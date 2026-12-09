@@ -1,0 +1,24 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "io.github.Niftory/sift",
+  "title": "Sift AI",
+  "description": "Connect AI agents to Sift customer support, social care cases, conversations, analytics, and human-confirmed replies.",
+  "version": "1.0.0",
+  "websiteUrl": "https://docs.getsift.ai/docs/developer/mcp",
+  "repository": {
+    "url": "https://github.com/Niftory/sift-mcp",
+    "source": "github"
+  },
+  "icons": [
+    {
+      "src": "https://www.getsift.ai/favicon.png",
+      "mimeType": "image/png"
+    }
+  ],
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://mcp.getsift.ai/mcp"
+    }
+  ]
+}
